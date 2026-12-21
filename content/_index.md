@@ -10,6 +10,12 @@ Uusi teksti ilmestyy harvoin.
 
 ### Uutta
 
+#### 21.12.2026
+
+[Sukutila](tarinat/sukutila) on julkaistu!
+
+Tarina ensimmäisen sodan veteraanista, joka ei tunnu saavan muistoiltaan rauhaa. 
+
 #### 19.8.2026
 
 [Vanha hautausmaa](tarinat/vanha_hautausmaa) on julkaistu!
