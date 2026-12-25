@@ -14,7 +14,7 @@ Uusi teksti ilmestyy harvoin.
 
 [Sukutila](tarinat/sukutila) on julkaistu!
 
-Tarina ensimmäisen sodan veteraanista, joka ei tunnu saavan muistoiltaan rauhaa. 
+Tarina vuoden lyhyimmästä päivästä luhistuneella maatilalla, jonka vanhan talon teljetyn oven takana odottaa jotain. 
 
 #### 19.8.2026
 
