@@ -1,5 +1,5 @@
 baseURL = 'https://juhotervo.fi'
-site.Language.Locale = 'fi-fi'
+Language.Locale = 'fi-fi'
 title = 'Blogi - Juho Tervo'
 theme = 'hugo-bearblog'
 copyright = "Copyright © 2026, Juho Tervo."
